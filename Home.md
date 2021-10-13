@@ -12,11 +12,11 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
 
-- [2021-10-14](https://github.com/opengeospatial/CoverageJSON/wiki/2021-10-14)
+- [2021-10-26](https://github.com/opengeospatial/CoverageJSON/wiki/2021-10-26)
 
 Last
 
-- [2021-10-14](https://github.com/opengeospatial/CoverageJSON/wiki/2021-10-14)
+- [2021-10-12](https://github.com/opengeospatial/CoverageJSON/wiki/2021-10-13)
 
 <details><summary>Older meetings</summary>
 <p>
