@@ -19,13 +19,45 @@ Last
 - [2022-01-19](https://github.com/opengeospatial/CoverageJSON/wiki/2022-01-19)
 
 <details><summary>Older meetings</summary>
-<p>
 
 - [2021-12-08](https://github.com/opengeospatial/CoverageJSON/wiki/2021-12-08) at the OGC Technical Meeting
 - [2021-11-24](https://github.com/opengeospatial/CoverageJSON/wiki/2021-11-24)
 - [2021-11-10](https://github.com/opengeospatial/CoverageJSON/wiki/2021-11-10)
 - [2021-10-27](https://github.com/opengeospatial/CoverageJSON/wiki/2021-10-27)
 - [2021-10-13](https://github.com/opengeospatial/CoverageJSON/wiki/2021-10-14)
+
+</details>
+
+## Plan
+
+### Objectives
+* Publish existing spec (V0.2) as OGC Community Standard in March 2022
+* Convergence with ISO 19123-1 and ISO19123-2 CIS would be a goal
+* Continued community support and performance would also be a goal (download useful data to a browser)
+
+### Tasks
+* Respond to vote comments (Started)
+* Adopt OGC Standards Document structure for Specification (DONE) see [OGC21-069 in Pending folder](https://portal.ogc.org/files/?artifact_id=99371&version=1)
+* Minor, informative improvements to specification as originally specified at https://covjson.org/ : 
+    * Add text to explain relation to ISO standards
+    * Add some top level, Dublin Core-like, metadata
+    * Produce a full JSON Schema (In Progress)
+    * Tighten specification of support for WKT for CRSs
+    * Alt-Range is not well understood or used, consider removal
+* Adopt CoverageJSON as OGC Community Standard (Target 2022-03)
+* Produce detailed CoverageJSON, CIS JSON, GeoTIFF, and CF-NetCDF3 comparison document via WCS SWG
+    * Keen volunteers identified! 
+    * Text in GitHub (Started)
+* Request and propose further improvements to CoverageJSON specification:
+    * Support for multiple time axes
+    * Support for JSON representation of CRSs, as in PROJJSON (not clear if backward compatible, or overlap with WKT)
+    * Other backward compatible improvements (V1.x)
+    * Support for JSON-LD V1.1 (not clear if backward compatible)
+    * Support binary nD arrays of data (probably not needed because gZip very effective)	
+    * Identify and plan V2.x
+
+----
+
 
 
 
