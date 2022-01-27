@@ -41,7 +41,7 @@ Last
 * Minor, informative improvements to specification as originally specified at https://covjson.org/ : 
     * Add text to explain relation to ISO standards
     * Add some top level, Dublin Core-like, metadata
-    * Produce a full JSON Schema (In Progress)
+    * Produce a full JSON Schema (In Progress, see [public repo](https://github.com/covjson/covjson-validator) )
     * Tighten specification of support for WKT for CRSs
     * Alt-Range is not well understood or used, consider removal
 * Adopt CoverageJSON as OGC Community Standard (Target 2022-03)
