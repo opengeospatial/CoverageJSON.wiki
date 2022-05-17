@@ -16,7 +16,7 @@ Next
 
 Last
 
-- [2022-05-04](https://github.com/opengeospatial/CoverageJSON/wiki/2022-05-04)
+
 
 <details><summary>Older meetings</summary>
 
