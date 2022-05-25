@@ -50,15 +50,15 @@ Last
 * Continued community support and performance would also be a goal (download useful data to a browser)
 
 ### Tasks
-* Respond to vote comments (Started)
+* Respond to vote comments (DONE)
 * Adopt OGC Standards Document structure for Specification (DONE) see [OGC21-069 in Pending folder](https://portal.ogc.org/files/?artifact_id=99371&version=1)
 * Minor, informative improvements to specification as originally specified at https://covjson.org/ : 
     * Add text to explain relation to ISO standards
     * Add some top level, Dublin Core-like, metadata
-    * Produce a full JSON Schema (In Progress, see [public repo](https://github.com/covjson/covjson-validator) )
-    * Tighten specification of support for WKT for CRSs
-    * Alt-Range is not well understood or used, consider removal
-* Adopt CoverageJSON as OGC Community Standard (Target 2022-03)
+    * Produce a full JSON Schema (DONE, see [public repo](https://github.com/covjson/covjson-validator) )
+    * Tighten specification of support for WKT for CRSs (DONE)
+    * Alt-Range is not well understood or used, consider removal (DONE)
+* Adopt CoverageJSON as OGC Community Standard (Target 2022-03, revised June 2022)
 * Produce detailed CoverageJSON, CIS JSON, GeoTIFF, and CF-NetCDF3 comparison document via WCS SWG
     * Keen volunteers identified! 
     * Text in GitHub (Started)
