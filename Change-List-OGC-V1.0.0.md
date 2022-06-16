@@ -1,5 +1,5 @@
 ## Change List
-From the original [Melodies V0.2 Draft](https://covjson.org/spec/) to [OGC Candidate Community Standard](https://opengeospatial.github.io/ogcna-auto-review/21-069.html) for OGC Architecture Board review.
+From the original Melodies V0.2 Draft to [OGC Candidate Community Standard](https://opengeospatial.github.io/ogcna-auto-review/21-069.html) for OGC Architecture Board review.
 
 ### Editorial only:
 Added OGC front matter and structure: contents, abstract, scope, references, terminology, conventions, bibliography, revisions, etc
@@ -27,13 +27,13 @@ Moved Acknowledgement Section
 [Clarified use of PROJJSON and WKT2 for CRS ](https://github.com/opengeospatial/CoverageJSON/issues/26)
  
 ### Restriction/De-scoping:
-om/The 22 outstanding CoverageJSON issues](https://github.com/opengeospatial/CoverageJSON/issues/11) were addressed, closed or moved into the possible future developments plan 
+[The 22 outstanding CoverageJSON issues](https://github.com/opengeospatial/CoverageJSON/issues/11) were addressed, closed or moved into the possible future developments plan 
 
 [Option for rangeAlternates removed](https://github.comFopengeospatial/CoverageJSON/issues/35)
 
 [Clarified and restricted the dimensionality of Domains and nDarrays](https://github.com/opengeospatial/CoverageJSON/issues/68)
  
 ### Additions:
-Intellectual Property Rights status clarified
+[Intellectual Property Rights status clarified](https://github.com/opengeospatial/CoverageJSON/issues/8)
 
-Added complete JSON Schema. Also added the JSON Schema to the community Sandbox/Playground
+Added complete JSON Schema. Also added the JSON Schema to the [community Sandbox/Playground](https://covjson.org/playground/)
