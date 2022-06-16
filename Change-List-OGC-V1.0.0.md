@@ -1,5 +1,5 @@
 ## Change List
-From the original Melodies V0.2 Draft to OGC Candidate Community Standard for OGC Architecture Board review.
+From the original [Melodies V0.2 Draft](https://covjson.org/spec/) to [OGC Candidate Community Standard](https://opengeospatial.github.io/ogcna-auto-review/21-069.html) for OGC Architecture Board review.
 
 ### Editorial only:
 Added OGC front matter and structure: contents, abstract, scope, references, terminology, conventions, bibliography, revisions, etc
