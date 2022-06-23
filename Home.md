@@ -56,7 +56,7 @@ Last
 * Adopt OGC Standards Document structure for Specification (DONE) see [OGC21-069 in Pending folder](https://portal.ogc.org/files/?artifact_id=99371&version=1)
 * Minor, informative improvements to specification as originally specified at https://covjson.org/ : 
     * Add text to explain relation to ISO standards (DONE)
-    * Add some top level, Dublin Core-like, metadata
+    * Add some top level, Dublin Core-like, metadata (NOT DONE - use Extension mechanism)
     * Produce a full JSON Schema (DONE, see [public repo](https://github.com/covjson/covjson-validator) )
     * Tighten specification of support for WKT for CRSs (DONE)
     * Alt-Range is not well understood or used, consider removal (DONE)
