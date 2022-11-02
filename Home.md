@@ -74,7 +74,7 @@ Last
 * Produce detailed CoverageJSON, CIS JSON, GeoTIFF, and CF-NetCDF3 comparison document via WCS SWG
     * Keen volunteers identified! 
     * Text in GitHub (DONE)
-    * Create Conceptual model
+    * Create Conceptual model (DONE)
 * Request and propose further improvements to CoverageJSON specification:
     * Support for multiple time axes (Tagged V1.1)
     * Support for JSON representation of CRSs, as in PROJJSON (Tagged V1.1)
