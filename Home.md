@@ -12,14 +12,15 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
 
-- [2022-11-02](https://github.com/opengeospatial/CoverageJSON/wiki/2022-11-02)
+- [2022-11-16](https://github.com/opengeospatial/CoverageJSON/wiki/2022-11-16)
 
 Last
 
-- [2022-10-19](https://github.com/opengeospatial/CoverageJSON/wiki/2022-10-19)
+- [2022-11-02](https://github.com/opengeospatial/CoverageJSON/wiki/2022-11-02)
 
 <details><summary>Older meetings</summary>
 
+- [2022-10-19](https://github.com/opengeospatial/CoverageJSON/wiki/2022-10-19)
 - [2022-10-05](https://github.com/opengeospatial/CoverageJSON/wiki/2022-10-05) Presentations at OGC TC Meeting, in Plenary Session 
 - [2022-09-21](https://github.com/opengeospatial/CoverageJSON/wiki/2022-09-21)
 - [2022-09-07](https://github.com/opengeospatial/CoverageJSON/wiki/2022-09-07)
