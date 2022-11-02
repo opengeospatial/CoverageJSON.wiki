@@ -70,7 +70,7 @@ Last
     * Produce a full JSON Schema (DONE, see [public repo](https://github.com/covjson/covjson-validator) )
     * Tighten specification of support for WKT for CRSs (DONE)
     * Alt-Range is not well understood or used, consider removal (DONE)
-* Adopt CoverageJSON as OGC Community Standard (Target 2022-03, revised June 2022, awaiting OAB Review)
+* Adopt CoverageJSON as OGC Community Standard (Target 2022-03, revised 2022-06, then 2022-12, passed OAB Review and public comments, awaiting formal approval)
 * Produce detailed CoverageJSON, CIS JSON, GeoTIFF, and CF-NetCDF3 comparison document via WCS SWG
     * Keen volunteers identified! 
     * Text in GitHub (DONE)
