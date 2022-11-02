@@ -63,7 +63,7 @@ Last
 
 ### Tasks
 * Respond to vote comments (DONE)
-* Adopt OGC Standards Document structure for Specification (DONE) see [OGC21-069 in Pending folder](https://portal.ogc.org/files/?artifact_id=99371&version=1)
+* Adopt OGC Standards Document structure for Specification (DONE) see [OGC21-069 in Pending folder](https://portal.ogc.org/files/?artifact_id=99371&version=1) and [latest ](https://opengeospatial.github.io/ogcna-auto-review/21-069.html)daily build 
 * Minor, informative improvements to specification as originally specified at https://covjson.org/ : 
     * Add text to explain relation to ISO standards (DONE)
     * Add some top level, Dublin Core-like, metadata (NOT DONE - use Extension mechanism)
