@@ -16,7 +16,7 @@ Next
 
 Last
 
-- [2023-01-11](https://github.com/opengeospatial/CoverageJSON/wiki/2023-01-11) Cancelled
+- [2023-01-11](https://github.com/opengeospatial/CoverageJSON/wiki/2023-01-11) Cancelled, but CoverageJSON now an OGC Community Standard as of 12 Dec 2022.
 
 <details><summary>Older meetings</summary>
 
