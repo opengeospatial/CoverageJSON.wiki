@@ -83,9 +83,11 @@ Last
     * Create Conceptual model (DONE)
 * Request requirements and propose further improvements to CoverageJSON specification:
     * Support for multiple time axes (Tagged V1.1)
-    * Support for JSON representation of CRSs, as in PROJJSON (Tagged V1.1)
+    * Support for other custom or categorical coordinate axes
+    * Support for JSON representation of CRSs, as in PROJJSON (Tagged V1.1, but wait for OGC CRS JSON or go with PROJJSON?)
     * Other backward compatible improvements (V1.x)
     * Support for JSON-LD V1.1 (not clear if backward compatible)
+    * Improve support for Tiling
     * Support binary nD arrays of data (probably not needed because gZip very effective)	
     * Identify and plan V2.x
 
