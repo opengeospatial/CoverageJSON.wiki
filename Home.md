@@ -64,7 +64,7 @@ Last
 
 ### Objectives
 * Publish existing spec (V0.2) as OGC Community Standard in March 2022 (DONE)
-* Convergence with ISO 19123-1 and ISO19123-2 CIS would be a goal
+* Convergence with ISO 19123-1 and ISO19123-2 CIS would be a goal (but ISO 19123-1 significantly revised, with ISO 19123-3 added)
 * Continued community support and performance would also be a goal (download useful data to a browser)
 
 ### Tasks
