@@ -63,7 +63,7 @@ Last
 ## Plan
 
 ### Objectives
-* Publish existing spec (V0.2) as OGC Community Standard in March 2022 DONE, Published 22 August 2023.
+* Publish existing spec (V0.2) as OGC Community Standard in March 2022 (DONE)
 * Convergence with ISO 19123-1 and ISO19123-2 CIS would be a goal
 * Continued community support and performance would also be a goal (download useful data to a browser)
 
@@ -76,12 +76,12 @@ Last
     * Produce a full JSON Schema (DONE, see [public repo](https://github.com/covjson/covjson-validator) )
     * Tighten specification of support for WKT for CRSs (DONE)
     * Alt-Range is not well understood or used, consider removal (DONE)
-* Adopt CoverageJSON as OGC Community Standard (Target 2022-03, revised 2022-06, then 2022-12, passed OAB Review and public comments, awaiting formal approval)
+* Adopt CoverageJSON as OGC Community Standard (Target 2022-03, revised 2022-06, then 2022-12, passed OAB Review, public comments, formal approval, published 2023-08-22)
 * Produce detailed CoverageJSON, CIS JSON, GeoTIFF, and CF-NetCDF3 comparison document via WCS SWG
     * Keen volunteers identified! 
     * Text in GitHub (DONE)
     * Create Conceptual model (DONE)
-* Request and propose further improvements to CoverageJSON specification:
+* Request requirements and propose further improvements to CoverageJSON specification:
     * Support for multiple time axes (Tagged V1.1)
     * Support for JSON representation of CRSs, as in PROJJSON (Tagged V1.1)
     * Other backward compatible improvements (V1.x)
