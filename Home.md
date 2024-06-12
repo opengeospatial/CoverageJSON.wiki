@@ -12,7 +12,7 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
 
-None planned
+- None planned
 
 Last
 
