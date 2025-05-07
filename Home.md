@@ -8,9 +8,8 @@ Otherwise, development of CoverageJSON is being conducted as an open process, th
 - Ensure you are "watching" [this repository](https://github.com/opengeospatial/CoverageJSON).
 
 ## Meetings 
-Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/index.php?m=projects&a=view&project_id=49&tab=2&artifact_id=99171), using GoToMeeting, stored in the OGC Portal in the [CoverageJSON project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=49&tab=2&artifact_id=99171).
 
-Informal community meetings have started in 2025 to discuss and plan development of COverageJSON. There are currently held using IBM Teams.
+Informal community meetings have started in 2025 to discuss and plan development of CoverageJSON. These are currently held using IBM Teams.
 
 Next
 
@@ -25,6 +24,8 @@ Older
 - [2025-04-09](https://github.com/opengeospatial/CoverageJSON/wiki/2025-04-09) 
 
 <details><summary>Past meetings as part of the OGC adoption process</summary>
+Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/index.php?m=projects&a=view&project_id=49&tab=2&artifact_id=99171), 
+using GoToMeeting, stored in the OGC Portal in the [CoverageJSON project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=49&tab=2&artifact_id=99171).
 
 - [2023-03-29](https://github.com/opengeospatial/CoverageJSON/wiki/2023-03-29)
 - [2023-02-08](https://github.com/opengeospatial/CoverageJSON/wiki/2023-02-08)
