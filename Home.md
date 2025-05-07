@@ -8,18 +8,25 @@ Otherwise, development of CoverageJSON is being conducted as an open process, th
 - Ensure you are "watching" [this repository](https://github.com/opengeospatial/CoverageJSON).
 
 ## Meetings 
-Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/index.php?m=projects&a=view&project_id=49&tab=2&artifact_id=99171), stored in the OGC Portal in the [CoverageJSON project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=49&tab=2&artifact_id=99171).
+Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/index.php?m=projects&a=view&project_id=49&tab=2&artifact_id=99171), using GoToMeeting, stored in the OGC Portal in the [CoverageJSON project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=49&tab=2&artifact_id=99171).
+
+Informal community meetings have started in 2025 to discuss and plan development of COverageJSON. There are currently held using IBM Teams.
 
 Next
 
-- None planned
+- [2025-06-29](https://github.com/opengeospatial/CoverageJSON/wiki/2023-03-29)
 
-Last
+Previous
+
+- [2025-05-08](https://github.com/opengeospatial/CoverageJSON/wiki/2025-05-08)
+
+Older
+
+- [2025-04-09](https://github.com/opengeospatial/CoverageJSON/wiki/2025-04-09) 
+
+<details><summary>Past meetings as part of the OGC adoption process</summary>
 
 - [2023-03-29](https://github.com/opengeospatial/CoverageJSON/wiki/2023-03-29)
-
-<details><summary>Older meetings</summary>
-
 - [2023-02-08](https://github.com/opengeospatial/CoverageJSON/wiki/2023-02-08)
 - [2023-01-25](https://github.com/opengeospatial/CoverageJSON/wiki/2023-01-25)
 - [2023-01-11](https://github.com/opengeospatial/CoverageJSON/wiki/2023-01-11) Cancelled, but CoverageJSON now OGC Community Standard from 12 Dec 2022.
