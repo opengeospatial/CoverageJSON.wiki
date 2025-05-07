@@ -75,24 +75,24 @@ using GoToMeeting, stored in the OGC Portal in the [CoverageJSON project folder]
 ## Plan
 
 ### Objectives
-* Publish existing spec (V0.2) as OGC Community Standard in March 2022 (DONE)
+* Publish existing spec (V0.2) as OGC Community Standard in March 2022 (**DONE**)
 * Convergence with ISO 19123-1 and ISO19123-2 CIS would be a goal (but ISO 19123-1 significantly revised, with ISO 19123-3 added)
-* Continued community support and performance would also be a goal (download useful data to a browser)
+* Continued community support and performance would also be a goal (download useful data to a browser) (**Ongoing**)
 
 ### Tasks
-* Respond to vote comments (DONE)
-* Adopt OGC Standards Document structure for Specification (DONE) see [OGC21-069 in Pending folder](https://portal.ogc.org/files/?artifact_id=99371&version=1) and [latest ](https://opengeospatial.github.io/ogcna-auto-review/21-069.html)daily build 
+* Respond to vote comments (**DONE**)
+* Adopt OGC Standards Document structure for Specification (**DONE**) see [OGC21-069 in Pending folder](https://portal.ogc.org/files/?artifact_id=99371&version=1) and [latest ](https://opengeospatial.github.io/ogcna-auto-review/21-069.html)daily build 
 * Minor, informative improvements to specification as originally specified at https://covjson.org/ : 
-    * Add text to explain relation to ISO standards (DONE)
-    * Add some top level, Dublin Core-like, metadata (NOT DONE - use Extension mechanism)
-    * Produce a full JSON Schema (DONE, see [public repo](https://github.com/covjson/covjson-validator) )
-    * Tighten specification of support for WKT for CRSs (DONE)
-    * Alt-Range is not well understood or used, consider removal (DONE)
-* Adopt CoverageJSON as OGC Community Standard (Target 2022-03, revised 2022-06, then 2022-12, passed OAB Review, public comments, formal approval, published 2023-08-22)
+    * Add text to explain relation to ISO standards (**DONE**)
+    * Add some top level, Dublin Core-like, metadata (**NOT DONE** - use Extension mechanism)
+    * Produce a full JSON Schema (**DONE**) See [public repo](https://github.com/covjson/covjson-validator)
+    * Tighten specification of support for WKT for CRSs (**DONE**)
+    * Alt-Range is not well understood or used, consider removal (**DONE**)
+* Adopt CoverageJSON as OGC Community Standard (Target 2022-03, revised 2022-06, then 2022-12, passed OAB Review, public comments, formal approval, published 2023-08-22) (**DONE**)
 * Produce detailed CoverageJSON, CIS JSON, GeoTIFF, and CF-NetCDF3 comparison document via WCS SWG
-    * Keen volunteers identified! 
-    * Text in GitHub (DONE)
-    * Create Conceptual model (DONE)
+    * Text in GitHub (**DONE**)
+    * Create Conceptual model (**DONE**)
+    * [Mapping beteween CoverageJSON and ISO19123](https://umltool.ogc.org/index.php?m=7 (**DONE**)
 * Request requirements and propose further improvements to CoverageJSON specification:
     * Support for multiple time axes (Tagged V1.1)
     * Support for other custom or categorical coordinate axes
