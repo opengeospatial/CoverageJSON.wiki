@@ -81,6 +81,8 @@ using GoToMeeting, stored in the OGC Portal in the [CoverageJSON project folder]
 * Convergence with ISO 19123-1 and ISO19123-2 CIS would be a goal (but ISO 19123-1 significantly revised, with ISO 19123-3 added)
 
 ### Tasks
+<details><summary>Minor changes to become OGC Community Standard</summary>
+
 * Respond to vote comments (**DONE**)
 * Adopt OGC Standards Document structure for Specification (**DONE**) see [OGC21-069 in Pending folder](https://portal.ogc.org/files/?artifact_id=99371&version=1) and [latest ](https://opengeospatial.github.io/ogcna-auto-review/21-069.html)daily build 
 * Minor, informative improvements to specification as originally specified at https://covjson.org/ : 
@@ -94,9 +96,18 @@ using GoToMeeting, stored in the OGC Portal in the [CoverageJSON project folder]
     * Text in GitHub (**DONE**)
     * Create Conceptual model (**DONE**)
     * [Mapping beteween CoverageJSON and ISO19123](https://umltool.ogc.org/index.php?m=7 (**DONE**)
-* Request requirements and propose further improvements to CoverageJSON specification:
-    * Agree contents of V1.0.1 Corrigendum 
-    * Agree contents of V1.1
+
+</details>
+
+Request requirements and propose further improvements to CoverageJSON specification:
+* Agree contents of V1.0.1 Corrigendum
+    * [Additional semantics from OMS](https://github.com/opengeospatial/CoverageJSON/issues/195)[Priority 1Highly desirable](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Priority%201%22)
+    * [Missing definition for narrowerThan](https://github.com/opengeospatial/CoverageJSON/issues/194)[V1.0.1](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3AV1.0.1)
+    * [Adding a prefix to CoverageJSON](https://github.com/opengeospatial/CoverageJSON/issues/191)[Priority 1Highly desirable](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Priority%201%22)
+    * [Add version to payload](https://github.com/opengeospatial/CoverageJSON/issues/162)[Editorial](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3AEditorial)
+    * [Registration of CURIE prefixes](https://github.com/opengeospatial/CoverageJSON/issues/16)[enhancementNew feature or request](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3Aenhancement)
+ 
+* Agree contents of V1.1
     * Support for multiple time axes (Tagged V1.1)
     * Support for other custom or categorical coordinate axes
     * Support for JSON representation of CRSs, as in PROJJSON (Tagged V1.1, but wait for OGC CRS JSON or go with PROJJSON?)
