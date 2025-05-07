@@ -30,6 +30,7 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 using GoToMeeting, stored in the OGC Portal in the [CoverageJSON project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=49&tab=2&artifact_id=99171).
 
 <details><summary>Past Meetings</summary>
+
 - [2023-03-29](https://github.com/opengeospatial/CoverageJSON/wiki/2023-03-29)
 - [2023-02-08](https://github.com/opengeospatial/CoverageJSON/wiki/2023-02-08)
 - [2023-01-25](https://github.com/opengeospatial/CoverageJSON/wiki/2023-01-25)
