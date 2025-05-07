@@ -22,6 +22,7 @@ Previous
 <details><summary>Older Meetings</summary>
 
 - [2025-04-09](https://github.com/opengeospatial/CoverageJSON/wiki/2025-04-09) 
+- [2024-12-03](https://github.com/opengeospatial/CoverageJSON/wiki/2024-12-03) 
 
 </details>
 
@@ -76,8 +77,8 @@ using GoToMeeting, stored in the OGC Portal in the [CoverageJSON project folder]
 
 ### Objectives
 * Publish existing spec (V0.2) as OGC Community Standard in March 2022 (**DONE**)
-* Convergence with ISO 19123-1 and ISO19123-2 CIS would be a goal (but ISO 19123-1 significantly revised, with ISO 19123-3 added)
 * Continued community support and performance would also be a goal (download useful data to a browser) (**Ongoing**)
+* Convergence with ISO 19123-1 and ISO19123-2 CIS would be a goal (but ISO 19123-1 significantly revised, with ISO 19123-3 added)
 
 ### Tasks
 * Respond to vote comments (**DONE**)
@@ -94,6 +95,8 @@ using GoToMeeting, stored in the OGC Portal in the [CoverageJSON project folder]
     * Create Conceptual model (**DONE**)
     * [Mapping beteween CoverageJSON and ISO19123](https://umltool.ogc.org/index.php?m=7 (**DONE**)
 * Request requirements and propose further improvements to CoverageJSON specification:
+    * Agree contents of V1.0.1 Corrigendum 
+    * Agree contents of V1.1
     * Support for multiple time axes (Tagged V1.1)
     * Support for other custom or categorical coordinate axes
     * Support for JSON representation of CRSs, as in PROJJSON (Tagged V1.1, but wait for OGC CRS JSON or go with PROJJSON?)
