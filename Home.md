@@ -13,14 +13,15 @@ Informal community meetings have started in 2025 to discuss and plan development
 
 Next
 
-- [2025-07-16](https://github.com/opengeospatial/CoverageJSON/wiki/2025-07-16)
+- [2025-07-30](https://github.com/opengeospatial/CoverageJSON/wiki/2025-07-30)
 
 Previous
 
-- [2025-06-04](https://github.com/opengeospatial/CoverageJSON/wiki/2025-06-04)
+- [2025-07-16](https://github.com/opengeospatial/CoverageJSON/wiki/2025-07-16)
 
 <details><summary>Older Meetings</summary>
 
+- [2025-06-04](https://github.com/opengeospatial/CoverageJSON/wiki/2025-06-04)
 - [2025-05-08](https://github.com/opengeospatial/CoverageJSON/wiki/2025-05-08)
 - [2025-04-09](https://github.com/opengeospatial/CoverageJSON/wiki/2025-04-09) 
 - [2024-12-03](https://github.com/opengeospatial/CoverageJSON/wiki/2024-12-03) 
