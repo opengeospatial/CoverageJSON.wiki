@@ -9,7 +9,7 @@ Otherwise, development of CoverageJSON is being conducted as an open process, th
 
 ## Meetings 
 
-Informal community meetings have started in 2025 to discuss and plan development of CoverageJSON. These were held using IBM Teams but now use [OGC's Agora platform](https://agora.ogc.org/c/coveragejson-ad-hoc-events/).
+Informal community meetings have started in 2025 to discuss and plan development of CoverageJSON. These were held using IBM Teams but now use [OGC's Agora platform](https://agora.ogc.org/c/coveragejson-ad-hoc-events/) which usually re-directs to a Teams session for non-Members.
 
 Next
 
