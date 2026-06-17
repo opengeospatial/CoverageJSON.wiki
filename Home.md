@@ -18,7 +18,7 @@ Next
 Previous
 
 - [2026-06-17](https://github.com/opengeospatial/CoverageJSON/wiki/2026-06-17) 
-- [2026-06-02](https://github.com/opengeospatial/CoverageJSON/wiki/2026-06-02) OGC Helsinki meeting 2 June 2026, presentations and discussions
+- [2026-06-02](https://github.com/opengeospatial/CoverageJSON/wiki/2026-06-02) OGC Helsinki meeting
 - [2026-05-20](https://github.com/opengeospatial/CoverageJSON/wiki/2026-05-20)
 - [2026-05-06](https://github.com/opengeospatial/CoverageJSON/wiki/2026-05-06)
 - [2026-04-22](https://github.com/opengeospatial/CoverageJSON/wiki/2026-04-22)
