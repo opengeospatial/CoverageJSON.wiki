@@ -13,10 +13,11 @@ Informal community meetings have started in 2025 to discuss and plan development
 
 Next
 
-- [2026-07-15](https://github.com/opengeospatial/CoverageJSON/wiki/2026-07-15)
+- [2026-07-29](https://github.com/opengeospatial/CoverageJSON/wiki/2026-07-29)
  
 Previous
 
+- [2026-07-15](https://github.com/opengeospatial/CoverageJSON/wiki/2026-07-15)
 - [2026-07-01](https://github.com/opengeospatial/CoverageJSON/wiki/2026-07-01)
 - [2026-06-17](https://github.com/opengeospatial/CoverageJSON/wiki/2026-06-17) 
 - [2026-06-02](https://github.com/opengeospatial/CoverageJSON/wiki/2026-06-02) OGC Helsinki meeting
