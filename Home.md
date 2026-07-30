@@ -124,13 +124,15 @@ using GoToMeeting, stored in the OGC Portal in the [CoverageJSON project folder]
 </details>
 
 Request requirements and propose further improvements to CoverageJSON specification:
-* Agree contents of V1.0.1 Corrigendum
-    * [Additional semantics from OMS](https://github.com/opengeospatial/CoverageJSON/issues/195)[Priority 1Highly desirable](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Priority%201%22)
-    * [Missing definition for narrowerThan](https://github.com/opengeospatial/CoverageJSON/issues/194)[V1.0.1](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3AV1.0.1)
-    * [Adding a prefix to CoverageJSON](https://github.com/opengeospatial/CoverageJSON/issues/191)[Priority 1Highly desirable](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Priority%201%22)
-    * [Add version to payload](https://github.com/opengeospatial/CoverageJSON/issues/162)[Editorial](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3AEditorial)
-    * [Registration of CURIE prefixes](https://github.com/opengeospatial/CoverageJSON/issues/16)[enhancementNew feature or request](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3Aenhancement)
- 
+* Agreed contents of V1.0.1 Corrigendum
+    * [Additional semantics from OMS](https://github.com/opengeospatial/CoverageJSON/issues/195)[DONE](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Priority%201%22)
+    * [Missing definition for narrowerThan](https://github.com/opengeospatial/CoverageJSON/issues/194)[DONE](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3AV1.0.1)
+    * [Adding a prefix to CoverageJSON](https://github.com/opengeospatial/CoverageJSON/issues/191)[DONE](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Priority%201%22)
+    * [Add version to payload](https://github.com/opengeospatial/CoverageJSON/issues/162)[DONE](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3AEditorial)
+    * [Registration of CURIE prefixes](https://github.com/opengeospatial/CoverageJSON/issues/16)[DONE, namespace prefixes in OGC Register](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3Aenhancement)
+    * [Added JSON-LD Context files to OGC register]   
+ * [Extended Temporal Reference System to support Temporal CRS for some Domain Types]
+
 * Agree contents of V1.1
     * Support for multiple time axes (Tagged V1.1)
     * Support for other custom or categorical coordinate axes
