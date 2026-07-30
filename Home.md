@@ -129,7 +129,7 @@ Request requirements and propose further improvements to CoverageJSON specificat
     * [Missing definition for narrowerThan](https://github.com/opengeospatial/CoverageJSON/issues/194)[DONE](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3AV1.0.1)
     * [Adding a prefix to CoverageJSON](https://github.com/opengeospatial/CoverageJSON/issues/191)[DONE](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Priority%201%22)
     * [Add version to payload](https://github.com/opengeospatial/CoverageJSON/issues/162)[DONE](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3AEditorial)
-    * [Registration of CURIE prefixes](https://github.com/opengeospatial/CoverageJSON/issues/16)[DONE, namespace prefixes in OGC Register](https://github.com/opengeospatial/CoverageJSON/issues?q=is%3Aissue%20state%3Aopen%20label%3Aenhancement)
+    * [Registration of CURIE prefixes](https://github.com/opengeospatial/CoverageJSON/issues/16)[DONE, namespace prefixes in OGC Register](https://github.com/opengeospatial/NamingAuthority/blob/master/incubation/namespaces/namespaces.csv)
     * [Added JSON-LD Context files to OGC register]   
  * [Extended Temporal Reference System to support Temporal CRS for some Domain Types]
 
