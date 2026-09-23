@@ -13,7 +13,7 @@ Informal community meetings have started in 2025 to discuss and plan development
 
 Next
 
-- [2026-08-12](https://github.com/opengeospatial/CoverageJSON/wiki/2026-08-12)
+- [2026-09-23](https://github.com/opengeospatial/CoverageJSON/wiki/2026-09-23)
  
 Previous
 
