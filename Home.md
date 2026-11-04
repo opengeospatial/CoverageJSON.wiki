@@ -17,7 +17,7 @@ Next
  
 Previous
 
-- [2026-10-22](https://github.com/opengeospatial/CoverageJSON/wiki/2026-10-22)
+- [2026-10-22](https://github.com/opengeospatial/CoverageJSON/wiki/2026-10-22) Postponed. No Quorum
 - [2026-10-07](https://github.com/opengeospatial/CoverageJSON/wiki/2026-10-07)
 - [2026-09-23](https://github.com/opengeospatial/CoverageJSON/wiki/2026-09-23)
 - [2026-07-29](https://github.com/opengeospatial/CoverageJSON/wiki/2026-07-29)
